@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+.terraform.lock.hcl
+
+# Sensitive files
+*.pem
+*.key
+
+# OS files
+.DS_Store
